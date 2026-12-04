@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #F7F4EB;
+    --bg-card: #EFECE2;
+    --bg-elevated: #FFFFFF;
+    --text-primary: #1E242B;
+    --text-secondary: #4A5562;
+    --accent-terracotta: #C85A32;
+    --accent-sage: #2E6F5E;
+    --accent-ochre: #D99B26;
+    --border-subtle: #D8D2C5;
+    --background: #F7F4EB;
+    --foreground: #1E242B;
+  }
+
+  * {
+    border-color: var(--border-subtle);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom Scrollbars (Warm Tactile Editorial Studio) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFECE2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3B5B76;
+  border: 2px solid #EFECE2;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1E242B;
+}
+
+/* Tactile Physical Button System (Clean Matte Borders, WCAG Compliant, Zero Clashing Slop) */
+.tactile-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  border-radius: 12px;
+  border: 1.5px solid #1E242B;
+  box-shadow: 0 3px 0 0 #1E242B;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  user-select: none;
+}
+
+.tactile-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 0 #1E242B;
+}
+
+.tactile-btn:disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* Tactile Card System */
+.storybook-card {
+  background-color: #FFFFFF;
+  border: 1.5px solid #1E242B;
+  border-radius: 16px;
+  box-shadow: 0 4px 0 0 #1E242B;
+}
+
+/* Matte Sheet Container */
+.storybook-sheet {
+  background-color: #FAF8F2;
+  border: 1.5px solid #D8D2C5;
+  border-radius: 12px;
+}
+
+/* pdfjs-dist v6 Selectable TextLayer */
+.textLayer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  line-height: 1;
+  text-size-adjust: none;
+  forced-color-adjust: none;
+  transform-origin: 0 0;
+  z-index: 2;
+}
+
+.textLayer span,
+.textLayer br {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+}
+
+.textLayer ::selection {
+  background: rgba(46, 111, 94, 0.28);
+}

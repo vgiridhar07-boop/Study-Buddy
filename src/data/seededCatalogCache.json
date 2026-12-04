@@ -1,0 +1,4368 @@
+{
+  "summary": {
+    "statesProcessed": 13,
+    "classesProcessed": 2,
+    "curriculaCount": 273,
+    "chaptersCount": 1326,
+    "lessonNotesCount": 1326,
+    "questionBanksCount": 5304,
+    "learningPathNodesCount": 6630,
+    "timestamp": "2026-11-15T11:10:08.641Z"
+  },
+  "sampleCurricula": [
+    {
+      "state": "Andhra Pradesh",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Telangana",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Karnataka",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "board": "ICSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "State Board",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "State Board",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Chemistry",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "CBSE",
+      "class_grade": "Class 10",
+      "subject": "Biology",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?biology",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Biology - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Mathematics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Physics",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "CBSE",
+      "class_grade": "Intermediate 1st Year",
+      "subject": "Chemistry",
+      "stream_group": "MPC",
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?chemistry",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Chemistry - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Physics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?physics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Physics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "board": "ICSE",
+      "class_grade": "Class 10",
+      "subject": "Mathematics",
+      "stream_group": null,
+      "official_pdf_url": "https://ncert.nic.in/textbook.php?mathematics",
+      "youtube_tutorial_ids": [
+        {
+          "videoId": "dQw4w9WgXcQ",
+          "title": "Mathematics - Complete Foundation Masterclass",
+          "channel": "SmartEdu Official"
+        }
+      ],
+      "syllabus_revision_diff": {
+        "status": "VERIFIED_CURRENT",
+        "academicYear": "2026-2027",
+        "revisionAlert": null
+      }
+    }
+  ],
+  "sampleQuestions": [
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Reflection and Spherical Mirrors",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Light — Reflection and Spherical Mirrors under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Light — Reflection and Spherical Mirrors. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_kpmm79",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Reflection and Spherical Mirrors",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Light — Reflection and Spherical Mirrors under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Light — Reflection and Spherical Mirrors. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_19im7v",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Reflection and Spherical Mirrors",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Light — Reflection and Spherical Mirrors under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Light — Reflection and Spherical Mirrors. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_ptayx1",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Reflection and Spherical Mirrors",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Light — Reflection and Spherical Mirrors under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Light — Reflection and Spherical Mirrors. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_8xu37p",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Refraction & Lenses",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Light — Refraction & Lenses under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Light — Refraction & Lenses. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_j91svt",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Refraction & Lenses",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Light — Refraction & Lenses under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Light — Refraction & Lenses. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_wq7jvd",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Refraction & Lenses",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Light — Refraction & Lenses under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Light — Refraction & Lenses. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_bcl04n",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Refraction & Lenses",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Light — Refraction & Lenses under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Light — Refraction & Lenses. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_sh225j",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Human Eye and Colourful World",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Human Eye and Colourful World under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Human Eye and Colourful World. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_itqwae",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Human Eye and Colourful World",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Human Eye and Colourful World under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Human Eye and Colourful World. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_srdq22",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Human Eye and Colourful World",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Human Eye and Colourful World under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Human Eye and Colourful World. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_i4l57a",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Human Eye and Colourful World",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Human Eye and Colourful World under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Human Eye and Colourful World. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_u5p88a",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Electricity & Circuits",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Electricity & Circuits under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Electricity & Circuits. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_azqh67",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Electricity & Circuits",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Electricity & Circuits under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Electricity & Circuits. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_v69htd",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Electricity & Circuits",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Electricity & Circuits under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Electricity & Circuits. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_qjyo5r",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Electricity & Circuits",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Electricity & Circuits under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Electricity & Circuits. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_1t3u9",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Magnetic Effects of Electric Current under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Magnetic Effects of Electric Current. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_ewcgf3",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Magnetic Effects of Electric Current under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Magnetic Effects of Electric Current. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_71ixhb",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Magnetic Effects of Electric Current under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Magnetic Effects of Electric Current. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_8o44e9",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Magnetic Effects of Electric Current under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Magnetic Effects of Electric Current. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_uxpttr",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Real Numbers",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Real Numbers under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Real Numbers. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_smrf1p",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Real Numbers",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Real Numbers under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Real Numbers. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_mkqifh",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Real Numbers",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Real Numbers under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Real Numbers. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_agop71",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Real Numbers",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Real Numbers under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Real Numbers. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_drex9v",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Polynomials",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Polynomials under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Polynomials. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_b6x0ry",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Polynomials",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Polynomials under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Polynomials. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_2cz376",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Polynomials",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Polynomials under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Polynomials. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_tgrb5e",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Polynomials",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Polynomials under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Polynomials. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_cn7p2q",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Pair of Linear Equations in Two Variables under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Pair of Linear Equations in Two Variables. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_z5oro8",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Pair of Linear Equations in Two Variables under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Pair of Linear Equations in Two Variables. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_642gxk",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Pair of Linear Equations in Two Variables under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Pair of Linear Equations in Two Variables. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_j1xxfc",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Pair of Linear Equations in Two Variables under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Pair of Linear Equations in Two Variables. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_q3f7k8",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Quadratic Equations",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Quadratic Equations under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Quadratic Equations. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_p0gjam",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Quadratic Equations",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Quadratic Equations under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Quadratic Equations. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_rb5mr6",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Quadratic Equations",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Quadratic Equations under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Quadratic Equations. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_a3u53i",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Quadratic Equations",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Quadratic Equations under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Quadratic Equations. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_dwpmtq",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Arithmetic Progressions (AP)",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Arithmetic Progressions (AP) under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Arithmetic Progressions (AP). Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_cd9ab5",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Arithmetic Progressions (AP)",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Arithmetic Progressions (AP) under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Arithmetic Progressions (AP). Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_krzdjl",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Arithmetic Progressions (AP)",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Arithmetic Progressions (AP) under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Arithmetic Progressions (AP). Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_xfohyn",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Arithmetic Progressions (AP)",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Arithmetic Progressions (AP) under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Arithmetic Progressions (AP). Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_77uz5",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Triangles & Similarity",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Triangles & Similarity under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Triangles & Similarity. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_f4mi4d",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Triangles & Similarity",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Triangles & Similarity under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Triangles & Similarity. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_r1dgv7",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Triangles & Similarity",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Triangles & Similarity under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Triangles & Similarity. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_uoup3x",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Triangles & Similarity",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Triangles & Similarity under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Triangles & Similarity. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_432x3x",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Coordinate Geometry",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Coordinate Geometry under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Coordinate Geometry. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_j343av",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Coordinate Geometry",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Coordinate Geometry under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Coordinate Geometry. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_dm7dj",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Coordinate Geometry",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Coordinate Geometry under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Coordinate Geometry. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_xzqhhz",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Coordinate Geometry",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Coordinate Geometry under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Coordinate Geometry. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_u6uzrr",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Introduction to Trigonometry",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Introduction to Trigonometry under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Introduction to Trigonometry. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_qhxa1z",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Introduction to Trigonometry",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Introduction to Trigonometry under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Introduction to Trigonometry. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_ywndaf",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Introduction to Trigonometry",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Introduction to Trigonometry under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Introduction to Trigonometry. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_jb0i7t",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Introduction to Trigonometry",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Introduction to Trigonometry under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Introduction to Trigonometry. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_ebvupz",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Applications of Trigonometry (Heights & Distances)",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Applications of Trigonometry (Heights & Distances) under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Applications of Trigonometry (Heights & Distances). Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_nk7b",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Applications of Trigonometry (Heights & Distances)",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Applications of Trigonometry (Heights & Distances) under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Applications of Trigonometry (Heights & Distances). Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_25k82h",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Applications of Trigonometry (Heights & Distances)",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Applications of Trigonometry (Heights & Distances) under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Applications of Trigonometry (Heights & Distances). Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_6hzsm1",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Applications of Trigonometry (Heights & Distances)",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Applications of Trigonometry (Heights & Distances) under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Applications of Trigonometry (Heights & Distances). Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_f6uxp5",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Chemical Reactions and Equations",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Chemical Reactions and Equations under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Chemical Reactions and Equations. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_1oifsj",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Chemical Reactions and Equations",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Chemical Reactions and Equations under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Chemical Reactions and Equations. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_osa54d",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Chemical Reactions and Equations",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Chemical Reactions and Equations under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Chemical Reactions and Equations. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_6or8z1",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Chemical Reactions and Equations",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Chemical Reactions and Equations under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Chemical Reactions and Equations. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_tiajbn",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Acids, Bases and Salts",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Acids, Bases and Salts under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Acids, Bases and Salts. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_3p6r0b",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Acids, Bases and Salts",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Acids, Bases and Salts under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Acids, Bases and Salts. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_p5xbz9",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Acids, Bases and Salts",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Acids, Bases and Salts under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Acids, Bases and Salts. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_bv1fz9",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Acids, Bases and Salts",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Acids, Bases and Salts under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Acids, Bases and Salts. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_eqqc0r",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Metals and Non-Metals",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Metals and Non-Metals under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Metals and Non-Metals. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_l2i2kq",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Metals and Non-Metals",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Metals and Non-Metals under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Metals and Non-Metals. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_svhfmy",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Metals and Non-Metals",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Metals and Non-Metals under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Metals and Non-Metals. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_qjnw7q",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Metals and Non-Metals",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Metals and Non-Metals under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Metals and Non-Metals. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_4o9k16",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Carbon and its Compounds",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Carbon and its Compounds under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Carbon and its Compounds. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_bzvjt9",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Carbon and its Compounds",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Carbon and its Compounds under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Carbon and its Compounds. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_mj65eb",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Carbon and its Compounds",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Carbon and its Compounds under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Carbon and its Compounds. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_kk5hub",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Chemistry",
+      "chapter_title": "Carbon and its Compounds",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Carbon and its Compounds under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Carbon and its Compounds. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_gm46qb",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Life Processes — Nutrition & Respiration",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Life Processes — Nutrition & Respiration under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Life Processes — Nutrition & Respiration. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_3vigtj",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Life Processes — Nutrition & Respiration",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Life Processes — Nutrition & Respiration under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Life Processes — Nutrition & Respiration. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_punp8n",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Life Processes — Nutrition & Respiration",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Life Processes — Nutrition & Respiration under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Life Processes — Nutrition & Respiration. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_185vw9",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Life Processes — Nutrition & Respiration",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Life Processes — Nutrition & Respiration under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Life Processes — Nutrition & Respiration. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_fnazt3",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Life Processes — Transportation & Excretion",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Life Processes — Transportation & Excretion under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Life Processes — Transportation & Excretion. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_molm4c",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Life Processes — Transportation & Excretion",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Life Processes — Transportation & Excretion under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Life Processes — Transportation & Excretion. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_plmgkc",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Life Processes — Transportation & Excretion",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Life Processes — Transportation & Excretion under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Life Processes — Transportation & Excretion. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_vfo5gc",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Life Processes — Transportation & Excretion",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Life Processes — Transportation & Excretion under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Life Processes — Transportation & Excretion. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_rxciqs",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Control and Coordination",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Control and Coordination under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Control and Coordination. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_h2dyhl",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Control and Coordination",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Control and Coordination under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Control and Coordination. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_hgnqpz",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Control and Coordination",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Control and Coordination under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Control and Coordination. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_fhn35z",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Control and Coordination",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Control and Coordination under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Control and Coordination. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_bjls1z",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "How do Organisms Reproduce?",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of How do Organisms Reproduce? under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in How do Organisms Reproduce?. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_pxomfy",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "How do Organisms Reproduce?",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of How do Organisms Reproduce? under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in How do Organisms Reproduce?. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_vm9ojm",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "How do Organisms Reproduce?",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of How do Organisms Reproduce? under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in How do Organisms Reproduce?. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_4ny6ki",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "How do Organisms Reproduce?",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of How do Organisms Reproduce? under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in How do Organisms Reproduce?. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_lsf8le",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Heredity & Our Environment",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Heredity & Our Environment under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Heredity & Our Environment. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_g4772p",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Heredity & Our Environment",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Heredity & Our Environment under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Heredity & Our Environment. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_53euup",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Heredity & Our Environment",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Heredity & Our Environment under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Heredity & Our Environment. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_gy5tlb",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Biology",
+      "chapter_title": "Heredity & Our Environment",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Heredity & Our Environment under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Heredity & Our Environment. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_9zsvht",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Paper IA: Functions & Domain/Range",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Paper IA: Functions & Domain/Range under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Paper IA: Functions & Domain/Range. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_m0r61a",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Paper IA: Functions & Domain/Range",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Paper IA: Functions & Domain/Range under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Paper IA: Functions & Domain/Range. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_gs4j8u",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Paper IA: Functions & Domain/Range",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Paper IA: Functions & Domain/Range under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Paper IA: Functions & Domain/Range. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_6av9ny",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Paper IA: Functions & Domain/Range",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Paper IA: Functions & Domain/Range under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Paper IA: Functions & Domain/Range. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_enn9hu",
+      "difficulty": "HARD"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Paper IA: Matrices and Determinants",
+      "tier": 1,
+      "marks": 1,
+      "question_text": "[Official State Board 1M] What is the governing physical/mathematical principle of Paper IA: Matrices and Determinants under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Paper IA: Matrices and Determinants. Marking rubric awards full 1M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_5lpm3a",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Paper IA: Matrices and Determinants",
+      "tier": 2,
+      "marks": 2,
+      "question_text": "[Official State Board 2M] What is the governing physical/mathematical principle of Paper IA: Matrices and Determinants under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Paper IA: Matrices and Determinants. Marking rubric awards full 2M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_pyz4mu",
+      "difficulty": "EASY"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Paper IA: Matrices and Determinants",
+      "tier": 4,
+      "marks": 4,
+      "question_text": "[Official State Board 4M] What is the governing physical/mathematical principle of Paper IA: Matrices and Determinants under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Paper IA: Matrices and Determinants. Marking rubric awards full 4M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_4blw96",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Paper IA: Matrices and Determinants",
+      "tier": 8,
+      "marks": 8,
+      "question_text": "[Official State Board 8M] What is the governing physical/mathematical principle of Paper IA: Matrices and Determinants under Andhra Pradesh Board criteria?",
+      "options": [
+        "Standard Law: Total quantity is conserved across the boundary.",
+        "Inverse proportion with square of coordinate distance.",
+        "Zero at equilibrium and maximum at surface boundaries.",
+        "Determined by external work done on system."
+      ],
+      "correct_option_index": 0,
+      "explanation": "Governed by fundamental conservation principles in Paper IA: Matrices and Determinants. Marking rubric awards full 8M for accurate definition and boundary constraints.",
+      "pedagogical_tip": "Always state the governing definition and include SI units.",
+      "question_hash": "qh_64c3xy",
+      "difficulty": "HARD"
+    }
+  ],
+  "pathNodes": [
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Reflection and Spherical Mirrors",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Reflection and Spherical Mirrors",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Reflection and Spherical Mirrors",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Reflection and Spherical Mirrors",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Reflection and Spherical Mirrors",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Refraction & Lenses",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Refraction & Lenses",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Refraction & Lenses",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Refraction & Lenses",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Light — Refraction & Lenses",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Human Eye and Colourful World",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Human Eye and Colourful World",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Human Eye and Colourful World",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Human Eye and Colourful World",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Human Eye and Colourful World",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Electricity & Circuits",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Electricity & Circuits",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Electricity & Circuits",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Electricity & Circuits",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Electricity & Circuits",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Physics",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Real Numbers",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Real Numbers",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Real Numbers",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Real Numbers",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Real Numbers",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Polynomials",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Polynomials",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Polynomials",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Polynomials",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Polynomials",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Quadratic Equations",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Quadratic Equations",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Quadratic Equations",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Quadratic Equations",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Quadratic Equations",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Arithmetic Progressions (AP)",
+      "level": 1,
+      "title": "Beginner (Foundation Explorer)",
+      "badge": "🌱 Level 1",
+      "color": "#64C5B1",
+      "description": "Plain-language big-picture story, core definitions, and 1-Mark foundational flashcards",
+      "gate_requirement": "Read Section 1 Notes + Score ≥70% on 5-Q Beginner Check",
+      "question_type": "1M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Arithmetic Progressions (AP)",
+      "level": 2,
+      "title": "Apprentice (Concept Builder)",
+      "badge": "🧭 Level 2",
+      "color": "#3D6B88",
+      "description": "Complete textbook rules, derivations, and 2-Mark short-answer practice",
+      "gate_requirement": "Complete Guided Examples + Score ≥75% on Apprentice Quiz",
+      "question_type": "2M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Arithmetic Progressions (AP)",
+      "level": 3,
+      "title": "Practitioner (Problem Solver)",
+      "badge": "⚙️ Level 3",
+      "color": "#4E876C",
+      "description": "Multi-step numericals, lab experiments, case studies, and 4-Mark analytical questions",
+      "gate_requirement": "Solve 3 Practice Problems + Score ≥80% on Practitioner Sprint",
+      "question_type": "4M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Arithmetic Progressions (AP)",
+      "level": 4,
+      "title": "Scholar (Board Exam Champion)",
+      "badge": "🏆 Level 4",
+      "color": "#D99B38",
+      "description": "Full 8-Mark long-answer writing, Previous Year Questions (PYQs), marking-scheme tricks",
+      "gate_requirement": "Pass Timed Board-Style Section Test (≥85%)",
+      "question_type": "8M"
+    },
+    {
+      "subject": "Mathematics",
+      "chapter_title": "Arithmetic Progressions (AP)",
+      "level": 5,
+      "title": "Grand Master (Topper & Competitive Rank)",
+      "badge": "👑 Level 5",
+      "color": "#C9644A",
+      "description": "HOTS, Olympiad / JEE / NEET / EAPCET / CA bridge challenges, speed-accuracy boss battle",
+      "gate_requirement": "Conquer the Grand Master Boss Quiz (≥90%)",
+      "question_type": "HOTS"
+    }
+  ]
+}
